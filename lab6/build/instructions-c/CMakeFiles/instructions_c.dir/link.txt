@@ -1,0 +1,1 @@
+/usr/bin/g++ -fPIC -shared -Wl,-soname,libinstructions_c.so -o ../libinstructions_c.so CMakeFiles/instructions_c.dir/src/instructions_c.cpp.o  ../instructions/libinstructions.a 

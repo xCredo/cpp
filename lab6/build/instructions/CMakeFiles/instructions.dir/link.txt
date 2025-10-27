@@ -1,0 +1,2 @@
+/usr/bin/ar qc libinstructions.a CMakeFiles/instructions.dir/src/instruction.cpp.o CMakeFiles/instructions.dir/src/start.cpp.o CMakeFiles/instructions.dir/src/finish.cpp.o CMakeFiles/instructions.dir/src/turn.cpp.o CMakeFiles/instructions.dir/src/ringroad.cpp.o CMakeFiles/instructions.dir/src/forward.cpp.o
+/usr/bin/ranlib libinstructions.a
